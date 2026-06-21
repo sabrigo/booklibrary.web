@@ -1,0 +1,27 @@
+.form {
+  padding: 16px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.fields {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.globalError {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--color-danger);
+  padding: 10px 12px;
+  background-color: var(--color-danger-bg);
+  border-radius: 6px;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}

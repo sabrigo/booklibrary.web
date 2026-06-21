@@ -1,0 +1,10 @@
+.actions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.statusAction {
+  width: 80px;
+  justify-content: center;
+}

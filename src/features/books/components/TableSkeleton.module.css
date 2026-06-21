@@ -1,0 +1,20 @@
+@keyframes shimmer {
+  0% { opacity: 0.5; }
+  50% { opacity: 1; }
+  100% { opacity: 0.5; }
+}
+
+.cell {
+  display: inline-block;
+  height: 14px;
+  border-radius: 4px;
+  background-color: var(--color-border);
+  animation: shimmer 1.4s ease-in-out infinite;
+  width: 70%;
+}
+
+.badge {
+  width: 64px;
+  height: 22px;
+  border-radius: 12px;
+}

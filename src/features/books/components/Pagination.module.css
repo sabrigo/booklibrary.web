@@ -1,0 +1,14 @@
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 16px 0;
+}
+
+.info {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  min-width: 100px;
+  text-align: center;
+}
